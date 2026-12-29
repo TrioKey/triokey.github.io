@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrioKey — One key, three credentials</title>
+<meta name="description" content="Passwords, verification codes, and passkeys in one local-first vault. No account, backups you choose.">
+<style>
+:root{--bg:#0d0f14;--card:#151923;--gold:#d4af37;--gold2:#f0d98c;--text:#e8e6df;--muted:#9aa0ae;--line:#262c3a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+a{color:var(--gold2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+header{padding:28px 0;display:flex;justify-content:space-between;align-items:center}
+.brand{font-weight:700;font-size:20px;color:var(--text);letter-spacing:.5px}
+nav a{margin-left:22px;color:var(--muted);font-size:15px}
+nav a:hover{color:var(--gold2)}
+.hero{text-align:center;padding:64px 0 48px}
+.hero h1{font-size:52px;letter-spacing:.5px;margin:20px 0 8px}
+.tagline{font-size:24px;color:var(--gold2);font-weight:600}
+.sub{color:var(--muted);max-width:620px;margin:16px auto 0;font-size:17px}
+.badge{display:inline-block;margin-top:26px;padding:6px 16px;border:1px solid var(--gold);border-radius:999px;color:var(--gold2);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding:32px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card .icon{font-size:28px}
+.card h3{margin:10px 0 6px;font-size:18px}
+.card p{color:var(--muted);font-size:15px}
+section{padding:28px 0}
+h2{font-size:28px;margin-bottom:14px}
+section p,section li{color:#c9ccd4}
+ul{padding-left:22px}li{margin:6px 0}
+.note{background:var(--card);border-left:3px solid var(--gold);border-radius:8px;padding:18px 22px;margin:20px 0}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:28px 0 40px;text-align:center;color:var(--muted);font-size:14px}
+footer a{margin:0 10px}
+.doc{padding:40px 0 8px}.doc h1{font-size:36px;margin-bottom:6px}
+.updated{color:var(--muted);font-size:14px;margin-bottom:24px}
+.doc h2{font-size:22px;margin:28px 0 8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<a class="brand" href="index.html">TrioKey</a>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="https://github.com/TrioKey">GitHub</a></nav>
+</header>
+
+<div class="hero">
+<svg width="110" height="110" viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TrioKey logo">
+<rect x="2" y="2" width="106" height="106" rx="24" fill="#151923" stroke="#d4af37" stroke-width="2"/>
+<circle cx="42" cy="46" r="19" fill="none" stroke="#d4af37" stroke-width="5"/>
+<circle cx="68" cy="46" r="19" fill="none" stroke="#f0d98c" stroke-width="5"/>
+<circle cx="55" cy="68" r="19" fill="none" stroke="#b8912c" stroke-width="5"/>
+</svg>
+<h1>TrioKey</h1>
+<p class="tagline">One key, three credentials</p>
+<p class="sub">Passwords, verification codes, and passkeys in one local-first vault. No account, no server holding your secrets — your data stays on your devices and in backups you choose.</p>
+<span class="badge">🚧 In development — not yet released</span>
+</div>
+<div class="grid">
+<div class="card"><div class="icon">🔐</div><h3>Three in one</h3><p>Password manager, TOTP authenticator, and passkey provider in a single app, with system autofill.</p></div>
+<div class="card"><div class="icon">🏠</div><h3>Local-first, no account</h3><p>No sign-up and no cloud account required. Your vault lives on your device, encrypted.</p></div>
+<div class="card"><div class="icon">☁️</div><h3>Backups you choose</h3><p>Encrypted backups to iCloud, Google Drive, or a local file — you decide where your data goes.</p></div>
+<div class="card"><div class="icon">📱</div><h3>Five platforms</h3><p>iOS, Android, macOS, Windows, and Linux, built with Flutter and a Rust core for consistent behavior everywhere.</p></div>
+<div class="card"><div class="icon">🛠️</div><h3>Developer &amp; Web3 credentials</h3><p>API keys, recovery codes, and cold-backup material alongside your everyday logins.</p></div>
+<div class="card"><div class="icon">🔄</div><h3>Easy migration</h3><p>Importers for popular authenticators and password managers are in progress, so moving in takes minutes.</p></div>
+</div>
+<section>
+<h2>Status</h2>
+<div class="note"><p>TrioKey is in active development and has not been released yet. Importers, real-device verification of system integrations, and store submission are in progress. Follow along on <a href="https://github.com/TrioKey">GitHub</a>.</p></div>
+</section>
+
+<footer>
+<p>TrioKey — one key, three credentials.</p>
+<p style="margin-top:10px"><a href="privacy.html">Privacy Policy</a>·<a href="support.html">Support</a>·<a href="https://github.com/TrioKey">GitHub</a></p>
+</footer>
+</div>
+</body>
+</html>
